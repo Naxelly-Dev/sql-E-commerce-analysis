@@ -1,6 +1,3 @@
-# sql-E-commerce-analysis
-E-commerce Sales & Customer Analytics System
-
 # SQL E-commerce Analysis Project
 Overview
 
